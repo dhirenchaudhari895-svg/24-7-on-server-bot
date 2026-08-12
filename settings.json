@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "Schoolsmp2-Un9N.aternos.me",
+    "port": 15205,
     "version": "1.20.1",
     "try-creative": false
   },
